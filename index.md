@@ -1,4 +1,4 @@
-[es-utils](./Home) / index
+[es-utils - API docs](./Home) / index
 
 # index
 

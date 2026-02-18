@@ -1,4 +1,4 @@
-[es-utils](./Home) / Array.extension.declarations
+[es-utils - API docs](./Home) / Array.extension.declarations
 
 # Array.extension.declarations
 

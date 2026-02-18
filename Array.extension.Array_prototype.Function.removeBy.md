@@ -1,4 +1,4 @@
-[es-utils](./Home) / [Array.extension](./Array.extension) / [Array\_prototype](./Array.extension.Namespace.Array_prototype) / removeBy
+[es-utils - API docs](./Home) / [Array.extension](./Array.extension) / [Array\_prototype](./Array.extension.Namespace.Array_prototype) / removeBy
 
 # Function: removeBy()
 

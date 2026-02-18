@@ -1,4 +1,4 @@
-[es-utils](./Home) / [Array.extension](./Array.extension) / [Array\_constructor](./Array.extension.Namespace.Array_constructor) / range
+[es-utils - API docs](./Home) / [Array.extension](./Array.extension) / [Array\_constructor](./Array.extension.Namespace.Array_constructor) / range
 
 # Function: range()
 

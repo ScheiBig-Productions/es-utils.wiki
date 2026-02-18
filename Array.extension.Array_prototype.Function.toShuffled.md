@@ -1,4 +1,4 @@
-[es-utils](./Home) / [Array.extension](./Array.extension) / [Array\_prototype](./Array.extension.Namespace.Array_prototype) / toShuffled
+[es-utils - API docs](./Home) / [Array.extension](./Array.extension) / [Array\_prototype](./Array.extension.Namespace.Array_prototype) / toShuffled
 
 # Function: toShuffled()
 

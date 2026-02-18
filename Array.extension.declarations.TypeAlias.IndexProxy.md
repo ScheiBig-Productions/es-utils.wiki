@@ -1,4 +1,4 @@
-[es-utils](./Home) / [Array.extension.declarations](./Array.extension.declarations) / IndexProxy
+[es-utils - API docs](./Home) / [Array.extension.declarations](./Array.extension.declarations) / IndexProxy
 
 # Type Alias: IndexProxy\<T\>
 

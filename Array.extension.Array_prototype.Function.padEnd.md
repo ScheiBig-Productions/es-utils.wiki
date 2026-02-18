@@ -1,4 +1,4 @@
-[es-utils](./Home) / [Array.extension](./Array.extension) / [Array\_prototype](./Array.extension.Namespace.Array_prototype) / padEnd
+[es-utils - API docs](./Home) / [Array.extension](./Array.extension) / [Array\_prototype](./Array.extension.Namespace.Array_prototype) / padEnd
 
 # Function: padEnd()
 
@@ -20,7 +20,7 @@ Similar to `String.prototype.padEnd`.
 | Parameter | Type | Description |
 | ------ | ------ | ------ |
 | `this` | `T`[] | `this` array that should be padded |
-| `targetLength` | `number` | - |
+| `targetLength` | `number` | Desired final length of the array. |
 | `fillValue` | `T` | Value used to pad the array. |
 
 ## Returns
